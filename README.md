@@ -9,6 +9,9 @@
   <a href="https://heyted.dev">
     <img src="https://img.shields.io/badge/Homepage-heyted.dev-FF5722?style=flat-square&logo=safari&logoColor=white" alt="Homepage" />
   </a>
+  <a href="https://jaeyeong.me">
+    <img src="https://img.shields.io/badge/Portfolio-jaeyeong.me-0F766E?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/ted-ryu/">
     <img src="https://img.shields.io/badge/LinkedIn-ted--ryu-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -27,7 +30,7 @@ Full-stack developer with 13+ years of hands-on experience building 0→1 produc
 
 I focus on backend architecture, cloud infrastructure, and AI orchestration systems that help teams ship real products with less complexity.
 
-Based in Seoul, South Korea. Available for collaboration in English and Korean.
+Based in Seoul, South Korea.
 
 ## At a Glance
 
@@ -72,4 +75,4 @@ Based in Seoul, South Korea. Available for collaboration in English and Korean.
 
 ## Contact
 
-If you are building a SaaS product, internal workflow, or AI-powered feature and need an engineer who can design the system and ship the release, reach out through [heyted.dev](https://heyted.dev) or [LinkedIn](https://www.linkedin.com/in/ted-ryu/).
+If you are building a SaaS product, internal workflow, or AI-powered feature and need an engineer who can design the system and ship the release, reach out through [heyted.dev](https://heyted.dev), [jaeyeong.me](https://jaeyeong.me), or [LinkedIn](https://www.linkedin.com/in/ted-ryu/).

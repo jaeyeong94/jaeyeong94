@@ -8,7 +8,7 @@
 
 백엔드 아키텍처, 클라우드 인프라, AI 오케스트레이션 시스템을 중심으로 팀이 더 적은 복잡도로 실제 제품을 출시할 수 있도록 돕습니다.
 
-서울을 기반으로 일하고 있으며, 영어와 한국어로 협업할 수 있습니다.
+서울을 기반으로 일하고 있습니다.
 
 ## 한눈에 보기
 
@@ -57,4 +57,4 @@
 
 ## 연락
 
-SaaS 제품, 내부 워크플로우, AI 기능을 설계하고 실제 릴리스까지 연결할 엔지니어가 필요하다면 [heyted.dev](https://heyted.dev) 또는 [LinkedIn](https://www.linkedin.com/in/ted-ryu/)으로 연락 주세요.
+SaaS 제품, 내부 워크플로우, AI 기능을 설계하고 실제 릴리스까지 연결할 엔지니어가 필요하다면 [heyted.dev](https://heyted.dev), [jaeyeong.me](https://jaeyeong.me), [LinkedIn](https://www.linkedin.com/in/ted-ryu/)으로 연락 주세요.
