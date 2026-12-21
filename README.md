@@ -26,7 +26,7 @@
 
 ## Overview
 
-Full-stack developer with 13+ years of hands-on experience building 0→1 products across fintech, blockchain, SaaS, and AI.
+Full-stack developer with 11+ years of hands-on experience building 0→1 products across fintech, blockchain, SaaS, and AI.
 
 I focus on backend architecture, cloud infrastructure, and AI orchestration systems that help teams ship real products with less complexity.
 
@@ -34,7 +34,7 @@ Based in Seoul, South Korea.
 
 ## At a Glance
 
-- 13+ years in product engineering and backend development
+- 11+ years in product engineering and backend development
 - 6+ 0→1 services built across fintech, SaaS, blockchain, and AI
 - Strong in backend architecture, AWS/Kubernetes infrastructure, and delivery from prototype to production
 - Open to freelance product engineering work and select long-term opportunities
